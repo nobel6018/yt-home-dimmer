@@ -1,0 +1,52 @@
+html.yt-home-dim ytd-browse[page-subtype="home"] {
+  position: relative;
+}
+
+html.yt-home-dim ytd-browse[page-subtype="home"] > *:not(.yt-home-dim-overlay) {
+  pointer-events: none;
+}
+
+ytd-browse[page-subtype="home"] > .yt-home-dim-overlay {
+  display: none;
+}
+
+html.yt-home-dim ytd-browse[page-subtype="home"] > .yt-home-dim-overlay {
+  display: block;
+  position: absolute;
+  inset: 0;
+  z-index: 2147483647;
+  pointer-events: auto;
+  background: rgba(0, 0, 0, calc(var(--yth-dim, 80) / 100));
+  backdrop-filter: blur(calc(var(--yth-blur, 0.7) * 20px));
+  -webkit-backdrop-filter: blur(calc(var(--yth-blur, 0.7) * 20px));
+}
+
+.yt-home-dim-quote-wrapper {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 22vh 6vw 0;
+  box-sizing: border-box;
+}
+
+.yt-home-dim-quote {
+  max-width: 1100px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.98);
+  font-size: clamp(2.25rem, 4vw, 3.75rem);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+  text-shadow: 0 2px 32px rgba(0, 0, 0, 0.7);
+  font-family:
+    'Pretendard',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Apple SD Gothic Neo',
+    'Noto Sans KR',
+    sans-serif;
+  user-select: none;
+}

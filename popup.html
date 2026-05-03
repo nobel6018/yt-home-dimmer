@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h1>YouTube Home Dimmer</h1>
+
+    <div class="setting">
+      <label for="dim">
+        <span class="label">Dim</span>
+        <span class="value" id="dim-value">80</span>
+      </label>
+      <input type="range" id="dim" min="60" max="100" step="1" />
+      <div class="hints">
+        <span>60</span>
+        <span>100</span>
+      </div>
+    </div>
+
+    <div class="setting">
+      <label for="blur">
+        <span class="label">Blur</span>
+        <span class="value" id="blur-value">0.7</span>
+      </label>
+      <input type="range" id="blur" min="0.2" max="1" step="0.1" />
+      <div class="hints">
+        <span>0.2</span>
+        <span>1.0</span>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
